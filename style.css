@@ -1,0 +1,116 @@
+/* FinFrenzy.io marketing site — deep-ocean theme (#083344). */
+:root {
+  --bg: #042330;
+  --bg-2: #083344;
+  --bg-3: #0b4257;
+  --accent: #38bdf8;
+  --accent-2: #fde047;
+  --text: #e9f6fb;
+  --muted: #9fc4d4;
+  --card: rgba(255, 255, 255, 0.04);
+  --border: rgba(56, 189, 248, 0.22);
+  --max: 1100px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(1200px 700px at 50% -10%, var(--bg-3), var(--bg) 70%);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(4, 35, 48, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+}
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.1rem; }
+.brand img { width: 34px; height: 34px; border-radius: 9px; }
+.nav-links { display: flex; gap: 22px; align-items: center; }
+.nav-links a { color: var(--muted); font-weight: 600; font-size: 0.95rem; }
+.nav-links a:hover { color: var(--text); text-decoration: none; }
+
+/* Hero */
+.hero { padding: 72px 0 56px; text-align: center; }
+.hero h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  font-weight: 800; line-height: 1.05; letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #fff, var(--accent));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero .tag { color: var(--accent-2); font-weight: 700; margin-top: 10px; font-size: 1.15rem; }
+.hero p.sub { color: var(--muted); max-width: 620px; margin: 18px auto 0; font-size: 1.1rem; }
+.hero-art {
+  margin: 34px auto 0; max-width: 680px; width: 100%;
+  border-radius: 20px; border: 1px solid var(--border);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+}
+
+/* Play badge / CTA */
+.cta { margin-top: 30px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 14px 26px; border-radius: 14px; font-weight: 800; font-size: 1.05rem;
+  background: linear-gradient(180deg, var(--accent), #0ea5e9);
+  color: #042330; border: none; cursor: pointer;
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
+}
+.btn:hover { text-decoration: none; transform: translateY(-1px); }
+.btn.secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); box-shadow: none; }
+
+/* Sections */
+section.block { padding: 60px 0; }
+section.block h2 {
+  font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 800; text-align: center;
+  letter-spacing: -0.01em;
+}
+section.block .lead { color: var(--muted); text-align: center; max-width: 640px; margin: 14px auto 0; }
+
+/* Features grid */
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 40px; }
+.feature {
+  background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+}
+.feature .ico { font-size: 1.8rem; }
+.feature h3 { margin: 12px 0 6px; font-size: 1.15rem; }
+.feature p { color: var(--muted); font-size: 0.97rem; }
+
+/* Screenshots */
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 40px; }
+.shots img { width: 100%; border-radius: 16px; border: 1px solid var(--border); }
+
+/* Legal / content pages */
+.page { padding: 56px 0 80px; }
+.page h1 { font-size: 2.2rem; font-weight: 800; }
+.page h2 { font-size: 1.3rem; margin: 32px 0 10px; }
+.page p, .page li { color: #cfe6ef; margin-top: 10px; }
+.page ul { margin-left: 22px; }
+.page .updated { color: var(--muted); margin-top: 8px; font-size: 0.95rem; }
+
+/* Footer */
+footer { border-top: 1px solid var(--border); padding: 36px 0; margin-top: 40px; color: var(--muted); }
+.foot { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; align-items: center; }
+.foot a { color: var(--muted); font-weight: 600; }
+.foot .links { display: flex; gap: 20px; flex-wrap: wrap; }
+
+@media (max-width: 560px) {
+  .nav-links { gap: 14px; }
+  .nav-links a:not(.btn) { display: none; }
+}

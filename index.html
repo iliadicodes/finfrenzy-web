@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinFrenzy.io — Shark Feeding Frenzy Arcade Game</title>
+  <meta name="description" content="Grow from a tiny reef shark into an apex predator. Eat fish, dodge rivals, survive the Mariana Trench, and climb the global leaderboard in FinFrenzy.io — a fast, addictive underwater arcade game." />
+  <meta property="og:title" content="FinFrenzy.io — Shark Feeding Frenzy" />
+  <meta property="og:description" content="Eat, grow, and dominate the reef. A fast, addictive shark arcade game." />
+  <meta property="og:image" content="assets/hero.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <img src="assets/icon.png" alt="FinFrenzy icon" />
+        <span>FinFrenzy.io</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="support.html">Support</a>
+        <a class="btn secondary" href="#get">Get the Game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Eat. Grow. Dominate the Reef.</h1>
+        <p class="tag">The shark feeding frenzy arcade game</p>
+        <p class="sub">
+          Start as a tiny reef shark and devour your way to apex-predator size.
+          Dodge bigger rivals, grab power-ups, survive the Mariana Trench, and
+          climb the global leaderboard. One more run — every time.
+        </p>
+        <div class="cta" id="get">
+          <a class="btn" href="#" aria-label="Get it on Google Play">▶ Get it on Google Play</a>
+          <a class="btn secondary" href="#features">See Features</a>
+        </div>
+        <img class="hero-art" src="assets/hero.jpg" alt="FinFrenzy shark gameplay art" />
+      </div>
+    </section>
+
+    <section class="block" id="features">
+      <div class="wrap">
+        <h2>Why you'll keep playing</h2>
+        <p class="lead">Simple to pick up, hard to put down. Built for quick runs and real progression.</p>
+        <div class="features">
+          <div class="feature">
+            <div class="ico">🦈</div>
+            <h3>Grow &amp; Evolve</h3>
+            <p>Eat fish to grow from a reef shark into a hammerhead, tiger, and megalodon — each run, each level.</p>
+          </div>
+          <div class="feature">
+            <div class="ico">🌊</div>
+            <h3>Themed Biomes</h3>
+            <p>From sunlit shallows to the Flamingo Resort Cove, Emerald Kelp Canyon, and the deep Mariana Trench.</p>
+          </div>
+          <div class="feature">
+            <div class="ico">⚡</div>
+            <h3>Power-Ups &amp; Chests</h3>
+            <p>Grab Chomp Stomp, Shell Swell shields, and sunken treasure chests for clutch comebacks.</p>
+          </div>
+          <div class="feature">
+            <div class="ico">🏆</div>
+            <h3>Global Leaderboard</h3>
+            <p>Sign in and battle real players worldwide for the top Findiver rank.</p>
+          </div>
+          <div class="feature">
+            <div class="ico">🎨</div>
+            <h3>Collect Skins</h3>
+            <p>Unlock dozens of shark skins and trails — from Orca to Rubber Ducky to Cupcake Shark.</p>
+          </div>
+          <div class="feature">
+            <div class="ico">☁️</div>
+            <h3>Cloud Save</h3>
+            <p>Your progress follows you — sign in to keep your clams, skins, and records safe.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="screenshots">
+      <div class="wrap">
+        <h2>Dive in</h2>
+        <p class="lead">A vibrant underwater world, built for mobile.</p>
+        <div class="shots">
+          <img src="assets/hero.jpg" alt="Gameplay screenshot 1" />
+          <img src="assets/screenshot1.jpg" alt="Gameplay screenshot 2" />
+          <img src="assets/screenshot2.jpg" alt="Gameplay screenshot 3" />
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap" style="text-align:center">
+        <h2>Ready to make a splash?</h2>
+        <p class="lead">Free to play. Dive in and start your feeding frenzy.</p>
+        <div class="cta">
+          <a class="btn" href="#">▶ Get it on Google Play</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div class="brand">
+        <img src="assets/icon.png" alt="FinFrenzy icon" style="width:28px;height:28px" />
+        <span>FinFrenzy.io</span>
+      </div>
+      <div class="links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+        <a href="mailto:lucius@servocrypt.com">Contact</a>
+      </div>
+      <div>© <span id="year"></span> FinFrenzy.io</div>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
