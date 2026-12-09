@@ -130,6 +130,18 @@ section.block .lead { color: var(--muted); text-align: center; max-width: 640px;
 .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin-top: 40px; }
 .shots img { width: 100%; border-radius: 16px; border: 1px solid var(--border); }
 
+/* Phone screenshots: tall portrait images shown as device-shaped tiles */
+.shots-phone { grid-template-columns: repeat(3, 1fr); justify-items: center; }
+.shots-phone img {
+  width: auto; height: 520px; max-width: 100%;
+  border-radius: 22px; border: 1px solid var(--border);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+}
+@media (max-width: 820px) {
+  .shots-phone { grid-template-columns: 1fr; }
+  .shots-phone img { height: auto; width: min(320px, 85%); }
+}
+
 /* Legal / content pages */
 .page { padding: 56px 0 80px; }
 .page h1 { font-size: 2.2rem; font-weight: 800; }
