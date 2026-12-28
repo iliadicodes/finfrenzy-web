@@ -1,6 +1,6 @@
 // Generates assets/og-banner.jpg (1200x630) from the enhanced "Fin Frenzy"
 // square art by cropping a wide band that keeps the title + shark, then adds a
-// small "NOW IN OPEN BETA • finfrenzy.io" badge at the bottom.
+// small "NOW ON GOOGLE PLAY • finfrenzy.io" badge at the bottom.
 // Run: node scripts/make-og.cjs
 const fs = require('fs');
 const path = require('path');
@@ -46,11 +46,11 @@ function roundRect(ctx, x, y, w, h, r) {
   ctx.fillStyle = scrim;
   ctx.fillRect(0, 0, W, H);
 
-  // --- NOW IN OPEN BETA badge (bottom-center) ---
+  // --- NOW ON GOOGLE PLAY badge (bottom-center) ---
   ctx.font = 'bold 30px Arial, sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
-  const badge = 'NOW IN OPEN BETA  •  finfrenzy.io';
+  const badge = 'NOW ON GOOGLE PLAY  •  finfrenzy.io';
   const bw = ctx.measureText(badge).width + 56, bh = 54;
   const bx = (W - bw) / 2, by = H - 68;
   roundRect(ctx, bx, by, bw, bh, bh / 2);
